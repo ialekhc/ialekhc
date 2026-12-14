@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="256" viewBox="0 0 1080 256">
+<title>Alekh Chaudhary — Software Engineering and Product Design</title>
+<rect width="1080" height="256" rx="22" fill="#0b1724"/>
+<g transform="translate(58 7) scale(.92)" fill="none" stroke="#5eead4" stroke-width="2">
+<rect x="748" y="38" width="158" height="180" rx="38" transform="rotate(-16 827 128)" opacity="0.18"/>
+<rect x="758" y="40" width="158" height="180" rx="38" transform="rotate(-12 837 130)" opacity="0.24"/>
+<rect x="768" y="42" width="158" height="180" rx="38" transform="rotate(-8 847 132)" opacity="0.30"/>
+<rect x="778" y="44" width="158" height="180" rx="38" transform="rotate(-4 857 134)" opacity="0.36"/>
+<rect x="788" y="46" width="158" height="180" rx="38" transform="rotate(0 867 136)" opacity="0.42"/>
+<rect x="798" y="48" width="158" height="180" rx="38" transform="rotate(4 877 138)" opacity="0.48"/>
+<rect x="808" y="50" width="158" height="180" rx="38" transform="rotate(8 887 140)" opacity="0.54"/>
+<rect x="818" y="52" width="158" height="180" rx="38" transform="rotate(12 897 142)" opacity="0.60"/>
+<rect x="828" y="54" width="158" height="180" rx="38" transform="rotate(16 907 144)" opacity="0.66"/>
+<rect x="838" y="56" width="158" height="180" rx="38" transform="rotate(20 917 146)" opacity="0.72"/>
+<rect x="848" y="58" width="158" height="180" rx="38" transform="rotate(24 927 148)" opacity="0.78"/>
+<rect x="858" y="60" width="158" height="180" rx="38" transform="rotate(28 937 150)" opacity="0.84"/>
+<rect x="868" y="62" width="158" height="180" rx="38" transform="rotate(32 947 152)" opacity="0.90"/>
+<rect x="878" y="64" width="158" height="180" rx="38" transform="rotate(36 957 154)" opacity="0.96"/>
+</g>
+<path d="M54 54h34" stroke="#5eead4" stroke-width="4"/>
+<text x="102" y="60" fill="#5eead4" font-family="DejaVu Sans Mono,monospace" font-size="18" letter-spacing="3">KATHMANDU, NEPAL</text>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="50" y="146" font-size="68" font-weight="bold" fill="#f8fafc" letter-spacing="-3">Alekh Chaudhary</text>
+<text x="54" y="201" font-size="27" fill="#c7d9ea">Software Engineering × Product Design</text>
+</g></svg>
