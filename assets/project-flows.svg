@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="170" viewBox="0 0 960 170">
+<title>Restaurant service, delivery and recruitment workflows</title>
+<g transform="translate(0 0)">
+<rect width="312" height="170" rx="18" fill="#0b1724"/>
+<g transform="translate(124 9)" stroke="#5eead4" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 43h44M14 39a18 18 0 0 1 36 0M32 21v-5m-4 0h8M15 49h34"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif"><text x="156" y="98" font-size="24" font-weight="bold" fill="#f8fafc">Restaurant POS</text>
+<text x="156" y="135" font-size="17" fill="#c7d9ea">Order → Prepare → Serve</text></g></g>
+<g transform="translate(324 0)">
+<rect width="312" height="170" rx="18" fill="#0b1724"/>
+<g transform="translate(124 9)" stroke="#7dd3fc" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M7 41V18h30v23H21m16-16h10l10 11v5h-4M37 41h4M7 41h2"/><circle cx="15" cy="42" r="6"/><circle cx="47" cy="42" r="6"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif"><text x="156" y="98" font-size="24" font-weight="bold" fill="#f8fafc">DokoMandu</text>
+<text x="156" y="135" font-size="17" fill="#c7d9ea">Order → Pickup → Delivery</text></g></g>
+<g transform="translate(648 0)">
+<rect width="312" height="170" rx="18" fill="#0b1724"/>
+<g transform="translate(124 9)" stroke="#c4b5fd" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"><circle cx="23" cy="22" r="8"/><path d="M7 49v-4a16 13 0 0 1 30-6m0-11 6 6 13-15M7 49h30"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif"><text x="156" y="98" font-size="24" font-weight="bold" fill="#f8fafc">Candidate Tracker</text>
+<text x="156" y="135" font-size="17" fill="#c7d9ea">Apply → Interview → Deploy</text></g></g>
+</svg>
