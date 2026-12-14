@@ -36,45 +36,19 @@
 
 ## Hello, I'm Alekh.
 
-I work at the intersection of **software engineering, product thinking, and interface design**.
+I'm a **mobile developer and UI/UX designer** based in Kathmandu, Nepal. I build apps with Flutter and Kotlin, and I use Figma to work through the details before I start coding.
 
-My focus is not simply writing code or making screens look good. I care about the full product system:
+I’m especially interested in what happens when several people share one workflow. On DokoMandu, for example, a customer places an order, a kitchen prepares it, and a rider delivers it. I design each screen around what that person needs to know and do next.
 
-- how users move through it,
-- how the architecture supports it,
-- how teams maintain it,
-- and how the product evolves after launch.
+### Explore my public repositories
 
-I build **mobile-first digital products** with an emphasis on clarity, scalability, usability, and long-term maintainability.
+| Project | What to explore |
+| --- | --- |
+| [Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos) | A mobile and iPad-friendly restaurant system built with React, Express and PostgreSQL. |
+| [Rive animations](https://github.com/ialekhc/rive-animations) | A Flutter animation study using Rive. |
+| [Digit Nepal website](https://github.com/ialekhc/DigitNepal-Web) | A company website built with Next.js, Tailwind CSS and Framer Motion. |
 
-</td>
-
-<td width="42%" valign="top">
-
-```yaml
-profile:
-  discipline:
-    - software engineering
-    - product design
-
-  focus:
-    - mobile systems
-    - UX architecture
-    - scalable platforms
-    - design systems
-
-  approach:
-    - understand
-    - simplify
-    - architect
-    - build
-    - measure
-    - improve
-```
-
-</td>
-</tr>
-</table>
+[Browse all repositories →](https://github.com/ialekhc?tab=repositories)
 
 ---
 
