@@ -1,52 +1,50 @@
-<h1 align="center">Alekh Chaudhary</h1>
+<img src="./assets/profile-header.svg" width="100%" alt="Alekh Chaudhary — Software Engineering × Product Design · Kathmandu, Nepal">
 
 <p align="center">
-  <strong>Mobile Developer &amp; UI/UX Designer</strong><br>
-  Kathmandu, Nepal
+  <a href="https://chaudharyalekh.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/alekh-chaudhary/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:chaudharyalekh@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/ialekhc?tab=repositories">Repositories</a>
 </p>
 
-<p align="center">
-  <a href="https://chaudharyalekh.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/alekh-chaudhary/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:chaudharyalekh@gmail.com">Email</a>
-</p>
+I’m Alekh, a software engineer and UI/UX designer specialising in **Flutter and native Android**. I design interfaces in Figma, build the apps and work on the APIs behind them.
 
-I design and build mobile apps for food delivery, restaurant operations and recruitment. I work from the first Figma prototype through to the Flutter or Kotlin implementation, including the APIs behind each screen.
+I’m especially interested in the moments when work changes hands. When a kitchen marks an order ready, what should the rider see? What should the customer see? Those questions shape both the interface and the data model.
 
-## Selected work
+## Selected projects
 
-### [DokoMandu](https://www.dokomandu.com/) · Food delivery
+### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
-I’m building three apps around a single order. Customers choose a meal and schedule delivery, kitchen staff manage incoming orders, and riders handle pickup and delivery. The design challenge is keeping the order status consistent while giving each person a different set of actions.
+A drink can be ready while the kitchen is still preparing the main course. The POS tracks each item separately, so bar and kitchen staff can work through their own queues while the server manages one table order.
 
-`Flutter` `Dart` `Riverpod` `Dio` `go_router`
-
-### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos) · Restaurant management
-
-I designed the ordering flow for phones and tablets so staff can take orders, send them to the kitchen and print receipts. Managers use the same system to review sales, track inventory and control staff access.
+I keep the backend in a single Express application with separate modules for each business area. [Architecture tests](https://github.com/ialekhc/digit-restaurant-pos/blob/main/server/src/architecture.test.js) check that modules use each other’s public entry points and that shared code stays independent of business logic.
 
 `React` `Node.js` `Express` `PostgreSQL`
 
-### Candidate Tracker · Recruitment
+### [DokoMandu](https://www.dokomandu.com/)
 
-I built a workflow that follows applicants from registration through interviews, medical checks, visa processing and deployment. Recruiters can review a candidate’s documents, see their current stage and check which steps are still open.
+I’m building three Flutter apps around the same order. Customers choose a delivery time and follow progress. Merchants manage availability and preparation. Riders see where to collect the order and where to take it.
+
+`Flutter` `Dart` `Riverpod` `Dio` `go_router`
+
+### Candidate Tracker
+
+I built a recruitment dashboard that brings interview notes, documents and visa progress into one candidate record. Recruiters can see which checks are complete and what still needs attention before deployment.
 
 `Next.js` `TypeScript`
 
-## More on GitHub
+## Engineering toolkit
 
-- **[Flutter and Rive](https://github.com/ialekhc/rive-animations)** — An animation study exploring how to bring interactive motion into a Flutter app.
-- **[Digit Nepal website](https://github.com/ialekhc/DigitNepal-Web)** — A company website built with Next.js, Tailwind CSS and Framer Motion.
-
-[Browse all repositories →](https://github.com/ialekhc?tab=repositories)
-
-## Tools I use
-
-| Area | Technologies |
-| --- | --- |
+| Area | Tools |
+|---|---|
 | Mobile | Flutter, Dart, Kotlin, Jetpack Compose |
-| Product design | Figma, interactive prototypes, design systems |
+| Interface design | Figma, Material 3, Rive |
 | Web and APIs | TypeScript, React, Next.js, Node.js, NestJS, Express |
-| Data and infrastructure | PostgreSQL, MongoDB, Redis, Firebase, Docker, Nginx |
+| Data and deployment | PostgreSQL, MongoDB, Redis, Firebase, Docker, Nginx |
 
-I’m currently exploring how to build reusable UI components in **Jetpack Compose** and keep them consistent with their Figma designs.
+## More to explore
+
+- [Flutter and Rive](https://github.com/ialekhc/rive-animations) — Experiments with interactive animation in Flutter.
+- [Digit Nepal](https://github.com/ialekhc/DigitNepal-Web) — A company website built with Next.js, Tailwind CSS and Framer Motion.
+
+**Currently exploring** how to translate Figma component variants into reusable Jetpack Compose components.
