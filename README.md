@@ -1,10 +1,10 @@
 <img src="./assets/profile-header.svg" width="100%" alt="Alekh Chaudhary — Software Engineering × Product Design · Kathmandu, Nepal">
 
 <p align="center">
-  <a href="https://chaudharyalekh.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/alekh-chaudhary/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:chaudharyalekh@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/ialekhc?tab=repositories">Repositories</a>
+  <a href="https://chaudharyalekh.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="21" height="21" align="absmiddle" alt=""> <strong>Portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/alekh-chaudhary/"><img src="https://skillicons.dev/icons?i=linkedin" width="21" height="21" align="absmiddle" alt=""> LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:chaudharyalekh@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="21" height="21" align="absmiddle" alt=""> Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/ialekhc?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="21" height="21" align="absmiddle" alt=""> Repositories</a>
 </p>
 
 ## About me
@@ -16,6 +16,8 @@ I work on products that people use during a shift, from taking a restaurant orde
 One detail I pay close attention to is what happens between taps. If a connection drops just after someone submits an order, the interface should make it clear whether the order went through and whether it’s safe to try again.
 
 ## Selected projects
+
+<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS order preparation and service, DokoMandu pickup and delivery, and Candidate Tracker recruitment stages">
 
 ### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
@@ -42,6 +44,10 @@ For example, a candidate can have a visa and a flight booked while reimbursement
 `Next.js` `TypeScript`
 
 ## Engineering toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,figma,react,ts,nextjs,nodejs,nestjs,postgres,mongodb,redis,firebase,docker,nginx&amp;perline=8" width="440" alt="Mobile, design, web and infrastructure tools listed below">
+</p>
 
 | Area | Tools |
 |---|---|
