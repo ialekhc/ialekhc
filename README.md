@@ -7,9 +7,13 @@
   <a href="https://github.com/ialekhc?tab=repositories">Repositories</a>
 </p>
 
-I’m Alekh, a software engineer and UI/UX designer specialising in **Flutter and native Android**. I design interfaces in Figma, build the apps and work on the APIs behind them.
+## About me
 
-I’m especially interested in the moments when work changes hands. When a kitchen marks an order ready, what should the rider see? What should the customer see? Those questions shape both the interface and the data model.
+I’m Alekh, a software engineer and UI/UX designer based in Kathmandu, Nepal. I specialise in **Flutter and native Android development** and I’m pursuing a master’s degree in Software Engineering.
+
+I work on products that people use during a shift, from taking a restaurant order to checking a candidate’s travel documents. I start by mapping what each person needs to see and do. Then I prototype the screens in Figma, build reusable components and connect them to the backend.
+
+One detail I pay close attention to is what happens between taps. If a connection drops just after someone submits an order, the interface should make it clear whether the order went through and whether it’s safe to try again.
 
 ## Selected projects
 
@@ -25,11 +29,15 @@ I keep the backend in a single Express application with separate modules for eac
 
 I’m building three Flutter apps around the same order. Customers choose a delivery time and follow progress. Merchants manage availability and preparation. Riders see where to collect the order and where to take it.
 
+A single status change means something different in each app. When a meal is ready, the kitchen has finished its work, the rider needs pickup details and the customer is still waiting for delivery. I design those screens together so the customer can distinguish “ready for pickup” from “on the way”.
+
 `Flutter` `Dart` `Riverpod` `Dio` `go_router`
 
 ### Candidate Tracker
 
 I built a recruitment dashboard that brings interview notes, documents and visa progress into one candidate record. Recruiters can see which checks are complete and what still needs attention before deployment.
+
+For example, a candidate can have a visa and a flight booked while reimbursement is still pending. The tracker treats reimbursement as a separate requirement, so the team can see what’s holding up deployment without searching through interview notes.
 
 `Next.js` `TypeScript`
 
