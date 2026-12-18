@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148" role="img" aria-labelledby="title">
+<title id="title">Three engineering focus areas: mobile-first SaaS, design systems and reliable delivery</title>
+<rect width="960" height="148" rx="15" fill="#0b1724"/>
+<g font-family="Arial,sans-serif">
+ <g fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="29" y="25" width="26" height="45" rx="5"/><path d="M36 32h12M40 63h4"/>
+ </g>
+ <text x="76" y="40" font-size="19" font-weight="700" fill="#f8fafc">Mobile-first SaaS</text>
+ <text x="76" y="64" font-size="14" fill="#c7d9ea">Business workflow automation</text>
+ <path d="M29 100h270" stroke="#334b60" stroke-width="1"/>
+ <text x="29" y="123" font-size="13" fill="#a8bdcf">Vendors · Operations · Apps</text>
+ <path d="M320 21v106" stroke="#334b60"/>
+ <g fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M350 38l13-11 13 11-13 11zM350 55l13 11 13-11M350 47l13 11 13-11"/>
+ </g>
+ <text x="395" y="40" font-size="19" font-weight="700" fill="#f8fafc">Design systems</text>
+ <text x="395" y="64" font-size="14" fill="#c7d9ea">Reusable UI foundations</text>
+ <path d="M350 100h270" stroke="#334b60" stroke-width="1"/>
+ <text x="350" y="123" font-size="13" fill="#a8bdcf">Tokens · Components · Motion</text>
+ <path d="M640 21v106" stroke="#334b60"/>
+ <g fill="none" stroke="#c4b5fd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M672 28l16 7v13c0 11-8 18-16 22-8-4-16-11-16-22V35zM664 48l6 6 10-12"/>
+ </g>
+ <text x="711" y="40" font-size="19" font-weight="700" fill="#f8fafc">Reliable delivery</text>
+ <text x="711" y="64" font-size="14" fill="#c7d9ea">Secure, maintainable systems</text>
+ <path d="M670 100h260" stroke="#334b60" stroke-width="1"/>
+ <text x="670" y="123" font-size="13" fill="#a8bdcf">APIs · Tests · Deployment</text>
+</g>
+</svg>
