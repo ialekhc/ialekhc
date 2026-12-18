@@ -1,34 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="124" viewBox="0 0 960 124" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="76" viewBox="0 0 960 76" role="img" aria-labelledby="title">
 <title id="title">Design with intent. Engineer for reliability. Build for impact.</title>
 <defs>
-  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#0c1723"/><stop offset="1" stop-color="#101f30"/></linearGradient>
-  <linearGradient id="track" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
-  <clipPath id="frame"><rect width="960" height="124" rx="16"/></clipPath>
+  <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0c1723"/><stop offset="1" stop-color="#101f30"/></linearGradient>
+  <linearGradient id="track"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+  <clipPath id="frame"><rect width="960" height="76" rx="12"/></clipPath>
 </defs>
 <style>
-@keyframes flow { 0% { transform:translateX(0);opacity:0 } 10% { opacity:1 } 90% { opacity:1 } 100% { transform:translateX(200px);opacity:0 } }
-@keyframes glow { 0%,100% { opacity:.35 } 50% { opacity:1 } }
+@keyframes flow {0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(132px);opacity:0}}
+@keyframes glow {0%,100%{opacity:.45}50%{opacity:1}}
 @media (prefers-reduced-motion:no-preference) {
-  .signal { animation:flow 5s linear infinite }
-  .pulse { animation:glow 4s ease-in-out infinite }
+.signal{animation:flow 4.5s linear infinite}
+.pulse{animation:glow 3.5s ease-in-out infinite}
 }
 </style>
 <g clip-path="url(#frame)">
-  <rect width="960" height="124" fill="url(#bg)"/>
-  <rect x="0" y="0" width="4" height="124" fill="url(#track)"/>
-  <text x="30" y="47" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Design with intent.</text>
-  <text x="30" y="80" font-family="Arial,sans-serif" font-size="25" fill="#c7d9ea">Engineer for reliability. Build for impact.</text>
-  <g stroke="#37566b" stroke-width="1.5" fill="none">
-    <path d="M693 32h45l28 30h126"/>
-    <path d="M693 92h45l28-30"/>
-    <path d="M693 62h199"/>
+  <rect width="960" height="76" fill="url(#bg)"/>
+  <rect width="3" height="76" fill="url(#track)"/>
+  <g font-family="Arial,sans-serif" font-size="20" fill="#e5edf6">
+    <text x="26" y="46" font-weight="700">Design with intent.</text>
+    <text x="215" y="46" fill="#b8cadd">Engineer for reliability.</text>
+    <text x="437" y="46" fill="#b8cadd">Build for impact.</text>
   </g>
-  <g fill="#0e1c2b" stroke="#5eead4" stroke-width="2">
-    <circle cx="693" cy="32" r="5"/><circle cx="693" cy="62" r="5"/><circle cx="693" cy="92" r="5"/>
-    <circle cx="766" cy="62" r="8"/>
-    <circle class="pulse" cx="893" cy="62" r="8"/>
+  <g fill="none" stroke="#385569" stroke-width="1.5">
+    <path d="M776 19h29l21 19h96"/>
+    <path d="M776 57h29l21-19"/>
+    <path d="M776 38h146"/>
   </g>
-  <circle class="signal" cx="693" cy="62" r="4" fill="#7dd3fc"/>
-  <path d="M30 107h895" stroke="#37566b" opacity=".65"/>
+  <g fill="#0e1c2b" stroke="#5eead4" stroke-width="1.5">
+    <circle cx="776" cy="19" r="3.5"/>
+    <circle cx="776" cy="38" r="3.5"/>
+    <circle cx="776" cy="57" r="3.5"/>
+    <circle cx="826" cy="38" r="6"/>
+    <circle class="pulse" cx="922" cy="38" r="6"/>
+  </g>
+  <circle class="signal" cx="790" cy="38" r="3" fill="#7dd3fc"/>
 </g>
 </svg>

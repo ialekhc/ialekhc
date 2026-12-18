@@ -1,14 +1,14 @@
-<img align="right" src="./assets/profile-portrait.webp" width="224" alt="Alekh Chaudhary — black-and-white portrait">
-
 # Alekh Chaudhary
+
+<img align="right" src="./assets/profile-portrait.webp" width="210" alt="Black-and-white portrait of Alekh Chaudhary">
 
 **Software Engineer · Product Designer · Technology Entrepreneur**
 
-Kathmandu, Nepal 🇳🇵
+Kathmandu, Nepal 🇳🇵 · Master's in Software Engineering (in progress)
 
-I build mobile applications, enterprise platforms and business management systems that connect thoughtful design with maintainable software architecture.
+I build mobile applications, enterprise platforms and business management systems with a focus on thoughtful user experiences and maintainable software architecture.
 
-Currently pursuing a Master's degree in Software Engineering, with a focus on mobile engineering, full-stack development, product design and practical business automation.
+My work spans mobile and full-stack engineering, product design, business automation and the technical decisions that make software reliable as it grows.
 
 [**Portfolio**](https://chaudharyalekh.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alekh-chaudhary/) &nbsp;·&nbsp; [Email](mailto:chaudharyalekh@gmail.com) &nbsp;·&nbsp; [Repositories](https://github.com/ialekhc?tab=repositories)
 
