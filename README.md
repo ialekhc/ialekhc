@@ -8,33 +8,61 @@
   <a href="https://github.com/ialekhc?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="21" height="21" align="absmiddle" alt=""> Repositories</a>
 </p>
 
-## About Me
+<p align="center">
+  <img src="./assets/profile-portrait.webp" width="160" height="200" alt="Black-and-white portrait of Alekh Chaudhary">
+  &nbsp;&nbsp;
+  <img src="./assets/profile-travel.webp" width="160" height="200" alt="Alekh Chaudhary overlooking the city">
+</p>
 
-I'm Alekh Chaudhary, a **Software Engineer, UI/UX Designer and Technology Entrepreneur** based in Kathmandu, Nepal, currently pursuing a Master's degree in Software Engineering.
+## About me
 
-I build digital products at the intersection of engineering, design and business operations. My expertise spans cross-platform mobile applications, native Android development, full-stack web applications and enterprise management systems.
+I'm **Alekh Chaudhary**, a software engineer, UI/UX designer and technology entrepreneur based in Kathmandu, Nepal, currently pursuing a Master's degree in Software Engineering.
 
-My approach combines thoughtful interface design, scalable software architecture and a practical understanding of real-world business challenges.
+My work sits at the intersection of product design, application engineering and business operations. I build mobile applications, web platforms and business management systems, with particular interest in the difficult parts of software: modelling real workflows, enforcing business rules, designing reliable interfaces and making systems easier to maintain.
 
-I believe good software should not simply work — it should make complex processes feel effortless.
+I approach engineering as more than writing code. The goal is to understand the problem, make deliberate architectural choices, deliver a coherent user experience and establish a foundation that can evolve as the business grows.
 
-## Selected Projects
+### Engineering focus
+
+| Discipline | What I focus on |
+| :--- | :--- |
+| **Software architecture** | Domain boundaries, modular systems, API contracts and maintainability |
+| **Mobile engineering** | Flutter, native Android, reusable UI components, application state and lifecycle |
+| **Full-stack development** | Type-safe web applications, REST APIs, relational data modelling and integration |
+| **Product engineering** | Workflow discovery, interaction design, design systems and accessibility |
+| **Security & reliability** | Server-side authorisation, validation, data protection and failure handling |
+| **Delivery & operations** | Automated checks, containerised deployments, health checks and recovery planning |
+
+## How I approach engineering
+
+<img src="./assets/engineering-workflow.svg" width="100%" alt="Engineering workflow: discover, design, build, validate, operate and iterate">
+
+- **Understand the domain first.** Identify the users, critical workflows, business constraints and operational risks before choosing a technology.
+- **Design for change.** Use explicit module boundaries and reusable components so a change in one part of the system does not unnecessarily affect another.
+- **Make failures visible.** Account for validation errors, missing data, network interruptions and ambiguous submission states.
+- **Treat security as a system property.** Enforce permissions at the API boundary rather than relying on hidden interface controls.
+- **Deliver with evidence.** Use appropriate automated tests, reviews, migration checks and deployment verification; distinguish working features from planned capabilities.
+
+## Selected projects
 
 <img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS: Order, Prepare, Serve. Candidate Tracker: Apply, Interview, Deploy.">
 
 ### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
-A restaurant management system designed to streamline daily hospitality operations, from order management and kitchen coordination to billing and reporting.
+A restaurant operations platform designed around the realities of a busy service environment: table management, order entry, separate preparation queues, inventory, checkout and reporting.
 
-- Restaurant and table management
-- Order processing and item-level tracking
-- Kitchen and bar workflow coordination
-- Modular backend architecture
-- Business reporting and operational insights
+**Engineering highlights**
 
-The backend follows a modular Express architecture, with [architecture tests](https://github.com/ialekhc/digit-restaurant-pos/blob/main/server/src/architecture.test.js) enforcing module boundaries and separation of concerns.
+- An Express modular monolith with distinct domains for orders, payments, inventory, authentication and other business capabilities.
+- Item-level preparation and service tracking across kitchen and bar queues.
+- Automated module-boundary checks that verify architectural constraints.
+- A deployment workflow with database migrations, backups and API health verification.
 
-`React` `Node.js` `Express` `PostgreSQL`
+The important design choice here is keeping related business operations coordinated while enforcing internal boundaries, without introducing distributed-system complexity prematurely.
+
+`React` `JavaScript` `Node.js` `Express` `PostgreSQL` `Docker`
+
+[Repository](https://github.com/ialekhc/digit-restaurant-pos) · [Architecture tests](https://github.com/ialekhc/digit-restaurant-pos/blob/main/server/src/architecture.test.js)
 
 ### Candidate Tracker
 
@@ -50,63 +78,57 @@ The platform centralises recruitment information, improves operational visibilit
 
 `Next.js` `TypeScript`
 
-### [Digit Nepal](https://github.com/ialekhc/DigitNepal-Web)
+### [Digit Nepal — Digital Technology Initiative](https://github.com/ialekhc/DigitNepal-Web)
 
-A digital technology initiative focused on delivering practical software solutions for businesses.
+My technology initiative focuses on practical digital solutions for local businesses, including mobile and web applications, internal systems, business automation and interface design.
 
-- Custom software development
-- Mobile and web applications
-- Enterprise management systems
-- UI/UX design and digital solutions
-- Business process automation
+The company website is built with a component-oriented frontend and separates the public brand experience from internal business tools.
 
-`Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
+`Next.js` `React` `Tailwind CSS` `Framer Motion`
 
-## Engineering Toolkit
+[Website repository](https://github.com/ialekhc/DigitNepal-Web)
+
+### [Flutter & Rive — Interaction Engineering](https://github.com/ialekhc/rive-animations)
+
+An experimental project exploring interactive animation, motion design and the relationship between application state and user feedback.
+
+`Flutter` `Dart` `Rive`
+
+## Technology stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,figma,react,ts,nextjs,nodejs,nestjs,postgres,mongodb,redis,firebase,docker,nginx&amp;perline=8" width="440" alt="Engineering toolkit">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,figma,react,ts,nextjs,nodejs,nestjs,postgres,mongodb,redis,firebase,docker,nginx,git,github&amp;perline=9" width="500" alt="Mobile, design, web, backend, data and infrastructure technologies">
 </p>
 
-| Domain | Technologies |
-|---|---|
-| Mobile Engineering | Flutter, Dart, Kotlin, Jetpack Compose |
-| Frontend Engineering | React, Next.js, TypeScript, Tailwind CSS |
-| Backend Engineering | Node.js, NestJS, Express |
-| Product Design | Figma, Material 3, Design Systems, Rive |
-| Database & Caching | PostgreSQL, MongoDB, Redis, Firebase |
-| Infrastructure & Deployment | Docker, Nginx, Git, VPS |
-| Software Architecture | Modular Architecture, REST APIs, RBAC |
+| Area | Technologies |
+| :--- | :--- |
+| Mobile | Flutter, Dart, Kotlin, Jetpack Compose, Android Studio |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend | Node.js, Express, NestJS, REST APIs |
+| Data | PostgreSQL, MongoDB, Redis, Firebase |
+| Design | Figma, Material 3, Rive, Design Systems |
+| Infrastructure | Docker, Nginx, Git, GitHub, VPS deployments |
+| Architecture | Modular monoliths, microservice concepts, RBAC, multitenant design |
 
-## Engineering Philosophy
+## What I'm exploring
 
-- Design for people, not just requirements.
-- Build maintainable systems before chasing unnecessary complexity.
-- Prioritise security, performance and reliability.
-- Treat user experience as an engineering responsibility.
-- Solve business problems rather than simply shipping features.
+- Mobile-first SaaS platforms for Nepalese businesses, including vendor and business management workflows.
+- Translating Figma design systems into reusable Flutter and Jetpack Compose components.
+- Practical trade-offs between modular monoliths and distributed systems.
+- Security-conscious API design, deployment automation and application observability.
 
-## Experiments & Exploration
+## Let's connect
 
-- [Flutter and Rive](https://github.com/ialekhc/rive-animations) — Interactive animations and mobile interface experiments.
-- Scalable SaaS architecture and multi-tenant systems.
-- Design system implementation in Jetpack Compose.
-- Business process automation and enterprise software.
-- Software security and DevOps practices.
+I'm interested in building useful products, collaborating with engineering and design teams, and contributing to software that solves practical problems.
 
-## Current Focus
-
-- Building scalable business management platforms.
-- Exploring native Android engineering with Kotlin and Jetpack Compose.
-- Developing mobile-first SaaS products for the Nepalese market.
-- Bridging the gap between product design and software architecture.
+- **Portfolio:** [chaudharyalekh.vercel.app](https://chaudharyalekh.vercel.app/)
+- **LinkedIn:** [Alekh Chaudhary](https://www.linkedin.com/in/alekh-chaudhary/)
+- **Email:** [chaudharyalekh@gmail.com](mailto:chaudharyalekh@gmail.com)
 
 ---
 
 <p align="center">
-  <strong>Engineering with purpose. Designing with empathy. Building for impact.</strong>
+  <strong>Engineer for reliability. Design for people. Build for the long term.</strong>
 </p>
 
-<p align="center">
-  Kathmandu, Nepal 🇳🇵
-</p>
+<p align="center">Kathmandu, Nepal 🇳🇵</p>
