@@ -2,48 +2,48 @@
 <title id="title">Restaurant POS — architecture overview</title>
 <desc id="desc">React interfaces connect to an Express modular monolith, with PostgreSQL persistence. Testing, migrations, backups and health checks support deployment.</desc>
 <defs>
- <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l7 4-7 4z" fill="#5eead4"/></marker>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l7 4-7 4z" fill="#d8ff43"/></marker>
 </defs>
 <style>
 @keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
 @media(prefers-reduced-motion:no-preference){.flow{animation:pulse 3s ease-in-out infinite}}
 </style>
-<rect width="960" height="280" rx="16" fill="#0b1724"/>
+<rect width="960" height="280" rx="16" fill="#171b16"/>
 <g font-family="Arial,sans-serif">
- <text x="28" y="36" font-size="21" font-weight="700" fill="#f8fafc">Restaurant POS · Architecture</text>
- <text x="28" y="57" font-size="13" fill="#a7bbce">Application boundaries, data flow and delivery controls</text>
+ <text x="28" y="36" font-size="21" font-weight="700" fill="#f4f3eb">Restaurant POS · Architecture</text>
+ <text x="28" y="57" font-size="13" fill="#abb6a3">Application boundaries, data flow and delivery controls</text>
  <g>
-  <rect x="28" y="81" width="248" height="124" rx="11" fill="#14283a" stroke="#2c465a"/>
-  <rect x="28" y="81" width="248" height="4" rx="2" fill="#5eead4"/>
-  <text x="47" y="110" font-size="18" font-weight="700" fill="#f8fafc">React interfaces</text>
-  <text x="47" y="136" font-size="14" fill="#c7d9ea">Floor service &amp; order entry</text>
-  <text x="47" y="158" font-size="14" fill="#c7d9ea">Kitchen &amp; bar queues</text>
-  <text x="47" y="180" font-size="14" fill="#c7d9ea">Checkout &amp; reporting</text>
+  <rect x="28" y="81" width="248" height="124" rx="11" fill="#20271e" stroke="#465043"/>
+  <rect x="28" y="81" width="248" height="4" rx="2" fill="#d8ff43"/>
+  <text x="47" y="110" font-size="18" font-weight="700" fill="#f4f3eb">React interfaces</text>
+  <text x="47" y="136" font-size="14" fill="#cbd0c8">Floor service &amp; order entry</text>
+  <text x="47" y="158" font-size="14" fill="#cbd0c8">Kitchen &amp; bar queues</text>
+  <text x="47" y="180" font-size="14" fill="#cbd0c8">Checkout &amp; reporting</text>
  </g>
- <path d="M284 143h44" stroke="#5eead4" stroke-width="2" marker-end="url(#arrow)" class="flow"/>
+ <path d="M284 143h44" stroke="#d8ff43" stroke-width="2" marker-end="url(#arrow)" class="flow"/>
  <g>
-  <rect x="336" y="81" width="288" height="124" rx="11" fill="#14283a" stroke="#2c465a"/>
-  <rect x="336" y="81" width="288" height="4" rx="2" fill="#7dd3fc"/>
-  <text x="355" y="110" font-size="18" font-weight="700" fill="#f8fafc">Express modular monolith</text>
-  <text x="355" y="136" font-size="14" fill="#c7d9ea">Orders · Payments · Inventory</text>
-  <text x="355" y="158" font-size="14" fill="#c7d9ea">Authentication · Users · Vendors</text>
-  <text x="355" y="180" font-size="14" fill="#c7d9ea">Reports · Shared services</text>
+  <rect x="336" y="81" width="288" height="124" rx="11" fill="#20271e" stroke="#465043"/>
+  <rect x="336" y="81" width="288" height="4" rx="2" fill="#b7e86b"/>
+  <text x="355" y="110" font-size="18" font-weight="700" fill="#f4f3eb">Express modular monolith</text>
+  <text x="355" y="136" font-size="14" fill="#cbd0c8">Orders · Payments · Inventory</text>
+  <text x="355" y="158" font-size="14" fill="#cbd0c8">Authentication · Users · Vendors</text>
+  <text x="355" y="180" font-size="14" fill="#cbd0c8">Reports · Shared services</text>
  </g>
- <path d="M632 143h44" stroke="#5eead4" stroke-width="2" marker-end="url(#arrow)" class="flow" style="animation-delay:-1.1s"/>
+ <path d="M632 143h44" stroke="#d8ff43" stroke-width="2" marker-end="url(#arrow)" class="flow" style="animation-delay:-1.1s"/>
  <g>
-  <rect x="684" y="81" width="248" height="124" rx="11" fill="#14283a" stroke="#2c465a"/>
-  <rect x="684" y="81" width="248" height="4" rx="2" fill="#c4b5fd"/>
-  <text x="703" y="110" font-size="18" font-weight="700" fill="#f8fafc">PostgreSQL</text>
-  <g fill="none" stroke="#c4b5fd" stroke-width="1.8"><ellipse cx="716" cy="132" rx="10" ry="4"/><path d="M706 132v17c0 5 20 5 20 0v-17M706 140c0 5 20 5 20 0"/></g>
-  <text x="737" y="143" font-size="14" fill="#c7d9ea">Persistent data</text>
-  <text x="703" y="180" font-size="14" fill="#c7d9ea">Relational business records</text>
+  <rect x="684" y="81" width="248" height="124" rx="11" fill="#20271e" stroke="#465043"/>
+  <rect x="684" y="81" width="248" height="4" rx="2" fill="#e1b9fd"/>
+  <text x="703" y="110" font-size="18" font-weight="700" fill="#f4f3eb">PostgreSQL</text>
+  <g fill="none" stroke="#e1b9fd" stroke-width="1.8"><ellipse cx="716" cy="132" rx="10" ry="4"/><path d="M706 132v17c0 5 20 5 20 0v-17M706 140c0 5 20 5 20 0"/></g>
+  <text x="737" y="143" font-size="14" fill="#cbd0c8">Persistent data</text>
+  <text x="703" y="180" font-size="14" fill="#cbd0c8">Relational business records</text>
  </g>
- <rect x="28" y="218" width="904" height="42" rx="9" fill="#101f2f"/>
- <text x="47" y="244" font-size="14" font-weight="700" fill="#5eead4">Delivery controls</text>
- <text x="199" y="244" font-size="14" fill="#c7d9ea">Architecture tests</text>
- <text x="359" y="244" font-size="14" fill="#c7d9ea">Migrations</text>
- <text x="485" y="244" font-size="14" fill="#c7d9ea">Backups</text>
- <text x="606" y="244" font-size="14" fill="#c7d9ea">Docker</text>
- <text x="732" y="244" font-size="14" fill="#c7d9ea">API health checks</text>
+ <rect x="28" y="218" width="904" height="42" rx="9" fill="#212820"/>
+ <text x="47" y="244" font-size="14" font-weight="700" fill="#d8ff43">Delivery controls</text>
+ <text x="199" y="244" font-size="14" fill="#cbd0c8">Architecture tests</text>
+ <text x="359" y="244" font-size="14" fill="#cbd0c8">Migrations</text>
+ <text x="485" y="244" font-size="14" fill="#cbd0c8">Backups</text>
+ <text x="606" y="244" font-size="14" fill="#cbd0c8">Docker</text>
+ <text x="732" y="244" font-size="14" fill="#cbd0c8">API health checks</text>
 </g>
 </svg>

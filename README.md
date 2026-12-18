@@ -1,20 +1,20 @@
-# Alekh Chaudhary
+<img src="./assets/portfolio-hero.svg" width="100%" alt="Alekh Chaudhary — Software Engineer and Product Designer, Kathmandu, Nepal. Mobile engineering, full-stack development and software architecture.">
 
-<img align="right" src="./assets/profile-portrait.webp" width="210" alt="Black-and-white portrait of Alekh Chaudhary">
-
-**Software Engineer · Product Designer · Technology Entrepreneur**
-
-Kathmandu, Nepal 🇳🇵 · Master's in Software Engineering (in progress)
-
-I build mobile applications, enterprise platforms and business management systems with a focus on thoughtful user experiences and maintainable software architecture.
-
-My work spans mobile and full-stack engineering, product design, business automation and the technical decisions that make software reliable as it grows.
-
+<p align="center">
 <a href="https://chaudharyalekh.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="20" height="20" align="absmiddle" alt=""> <strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/alekh-chaudhary/"><img src="https://skillicons.dev/icons?i=linkedin" width="20" height="20" align="absmiddle" alt=""> LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:chaudharyalekh@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="20" height="20" align="absmiddle" alt=""> Email</a> &nbsp; · &nbsp; <a href="https://github.com/ialekhc?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="20" height="20" align="absmiddle" alt=""> Repositories</a>
+</p>
 
-<br clear="both">
+## About
 
-<img src="./assets/portfolio-motion.svg" width="100%" alt="Design with intent. Engineer for reliability. Build for impact.">
+I build mobile applications, enterprise platforms and business management systems where thoughtful design meets maintainable software architecture.
+
+I'm a software engineer, product designer and technology entrepreneur based in Kathmandu, Nepal, currently pursuing a Master's degree in Software Engineering. My work focuses on practical software for real business operations, from workflow design and reusable interfaces to APIs, data and dependable delivery.
+
+<p align="center">
+  <a href="#selected-work"><strong>Selected work</strong></a> &nbsp; · &nbsp;
+  <a href="#technical-expertise"><strong>Technology stack</strong></a> &nbsp; · &nbsp;
+  <a href="#engineering-approach"><strong>Engineering approach</strong></a>
+</p>
 
 ## Selected work
 
@@ -55,7 +55,7 @@ The platform centralises recruitment information, improves operational visibilit
   <img src="https://raw.githubusercontent.com/ialekhc/DigitNepal-Web/main/client/public/brand/logo-dark.png" width="128" alt="Digit Nepal logo">
 </picture>
 
-Technology initiative focused on practical digital solutions for businesses, including custom applications, internal management systems and digital product design.
+A technology initiative focused on digital solutions for businesses, spanning custom applications, internal management systems and product design.
 
 The company website uses a component-based frontend with a separate public-facing brand experience.
 
@@ -75,7 +75,7 @@ Interaction engineering experiments exploring state-driven animation, motion des
 
 ## Technical expertise
 
-| Capability | Technology stack |
+| Engineering domain | Technology stack |
 | :--- | :--- |
 | **Mobile engineering** | <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" width="125" alt=""> <br> Flutter · Dart · Kotlin · Jetpack Compose |
 | **Web & frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" width="155" alt=""> <br> React · Next.js · TypeScript · JavaScript · Tailwind CSS |
@@ -97,11 +97,9 @@ Interaction engineering experiments exploring state-driven animation, motion des
 
 <img src="./assets/focus-layers.svg" width="100%" alt="Current interests: mobile-first SaaS, reusable design systems and reliable software delivery.">
 
-- Building mobile-first business management and SaaS platforms for Nepalese businesses.
-- Translating design systems into reusable Flutter and Jetpack Compose components.
-- Exploring scalable architectures, secure APIs and deployment automation.
+Building mobile-first business management platforms for Nepalese businesses, translating design systems into reusable components, and exploring secure, scalable application architectures.
 
 ---
 
-<p align="center"><strong>Let's build software that makes a difference.</strong></p>
+<p align="center"><strong>Build useful software. Make it beautiful. Make it last.</strong></p>
 <p align="center"><a href="https://chaudharyalekh.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/alekh-chaudhary/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:chaudharyalekh@gmail.com">Get in touch</a></p>

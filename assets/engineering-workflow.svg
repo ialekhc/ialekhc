@@ -9,18 +9,18 @@
 .node { animation:breathe 3s ease-in-out infinite }
 }
 </style>
-<rect width="960" height="220" rx="18" fill="#0b1724"/>
-<text x="32" y="39" fill="#f8fafc" font-size="20" font-weight="bold" font-family="Arial,sans-serif">From problem to dependable software</text>
-<path d="M116 90H844" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
-<path d="M116 90H844" stroke="#5eead4" stroke-width="2" opacity=".35" stroke-linecap="round"/>
-<circle class="runner" cx="116" cy="90" r="5" fill="#5eead4"/>
-<g><circle class="node" style="animation-delay:0s" cx="116" cy="90" r="14" fill="#0b1724" stroke="#5eead4" stroke-width="2"/><circle cx="116" cy="90" r="4" fill="#5eead4"/><text x="116" y="129" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Discover</text><text x="116" y="153" text-anchor="middle" fill="#b8cadd" font-family="Arial,sans-serif" font-size="12.5">Understand the domain</text></g>
-<g><circle class="node" style="animation-delay:-0.35s" cx="298" cy="90" r="14" fill="#0b1724" stroke="#5eead4" stroke-width="2"/><circle cx="298" cy="90" r="4" fill="#5eead4"/><text x="298" y="129" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Design</text><text x="298" y="153" text-anchor="middle" fill="#b8cadd" font-family="Arial,sans-serif" font-size="12.5">Model the solution</text></g>
-<g><circle class="node" style="animation-delay:-0.7s" cx="480" cy="90" r="14" fill="#0b1724" stroke="#5eead4" stroke-width="2"/><circle cx="480" cy="90" r="4" fill="#5eead4"/><text x="480" y="129" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Build</text><text x="480" y="153" text-anchor="middle" fill="#b8cadd" font-family="Arial,sans-serif" font-size="12.5">Implement boundaries</text></g>
-<g><circle class="node" style="animation-delay:-1.0499999999999998s" cx="662" cy="90" r="14" fill="#0b1724" stroke="#5eead4" stroke-width="2"/><circle cx="662" cy="90" r="4" fill="#5eead4"/><text x="662" y="129" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Validate</text><text x="662" y="153" text-anchor="middle" fill="#b8cadd" font-family="Arial,sans-serif" font-size="12.5">Test critical paths</text></g>
-<g><circle class="node" style="animation-delay:-1.4s" cx="844" cy="90" r="14" fill="#0b1724" stroke="#5eead4" stroke-width="2"/><circle cx="844" cy="90" r="4" fill="#5eead4"/><text x="844" y="129" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Operate</text><text x="844" y="153" text-anchor="middle" fill="#b8cadd" font-family="Arial,sans-serif" font-size="12.5">Observe and iterate</text></g>
-<path d="M844 167v15H116v-15" stroke="#8497af" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
-<path d="m111 172 5-5 5 5" fill="none" stroke="#8497af" stroke-width="1.5"/>
-<rect x="393" y="170" width="174" height="25" rx="12" fill="#0b1724"/>
-<text x="480" y="186" text-anchor="middle" fill="#c7d9ea" font-family="Arial,sans-serif" font-size="13">Continuous feedback</text>
+<rect width="960" height="220" rx="18" fill="#171b16"/>
+<text x="32" y="39" fill="#f4f3eb" font-size="20" font-weight="bold" font-family="Arial,sans-serif">From problem to dependable software</text>
+<path d="M116 90H844" stroke="#465043" stroke-width="2" stroke-linecap="round"/>
+<path d="M116 90H844" stroke="#d8ff43" stroke-width="2" opacity=".35" stroke-linecap="round"/>
+<circle class="runner" cx="116" cy="90" r="5" fill="#d8ff43"/>
+<g><circle class="node" style="animation-delay:0s" cx="116" cy="90" r="14" fill="#171b16" stroke="#d8ff43" stroke-width="2"/><circle cx="116" cy="90" r="4" fill="#d8ff43"/><text x="116" y="129" text-anchor="middle" fill="#f4f3eb" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Discover</text><text x="116" y="153" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="12.5">Understand the domain</text></g>
+<g><circle class="node" style="animation-delay:-0.35s" cx="298" cy="90" r="14" fill="#171b16" stroke="#d8ff43" stroke-width="2"/><circle cx="298" cy="90" r="4" fill="#d8ff43"/><text x="298" y="129" text-anchor="middle" fill="#f4f3eb" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Design</text><text x="298" y="153" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="12.5">Model the solution</text></g>
+<g><circle class="node" style="animation-delay:-0.7s" cx="480" cy="90" r="14" fill="#171b16" stroke="#d8ff43" stroke-width="2"/><circle cx="480" cy="90" r="4" fill="#d8ff43"/><text x="480" y="129" text-anchor="middle" fill="#f4f3eb" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Build</text><text x="480" y="153" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="12.5">Implement boundaries</text></g>
+<g><circle class="node" style="animation-delay:-1.0499999999999998s" cx="662" cy="90" r="14" fill="#171b16" stroke="#d8ff43" stroke-width="2"/><circle cx="662" cy="90" r="4" fill="#d8ff43"/><text x="662" y="129" text-anchor="middle" fill="#f4f3eb" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Validate</text><text x="662" y="153" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="12.5">Test critical paths</text></g>
+<g><circle class="node" style="animation-delay:-1.4s" cx="844" cy="90" r="14" fill="#171b16" stroke="#d8ff43" stroke-width="2"/><circle cx="844" cy="90" r="4" fill="#d8ff43"/><text x="844" y="129" text-anchor="middle" fill="#f4f3eb" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Operate</text><text x="844" y="153" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="12.5">Observe and iterate</text></g>
+<path d="M844 167v15H116v-15" stroke="#879183" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<path d="m111 172 5-5 5 5" fill="none" stroke="#879183" stroke-width="1.5"/>
+<rect x="393" y="170" width="174" height="25" rx="12" fill="#171b16"/>
+<text x="480" y="186" text-anchor="middle" fill="#cbd0c8" font-family="Arial,sans-serif" font-size="13">Continuous feedback</text>
 </svg>
