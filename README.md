@@ -1,4 +1,5 @@
-<img src="./assets/profile-header.svg" width="100%" alt="Alekh Chaudhary — Software Engineering × Product Design · Kathmandu, Nepal">
+
+<img src="./assets/profile-header.svg" width="100%" alt="Alekh Chaudhary — Software Engineer & Product Designer · Kathmandu, Nepal">
 
 <p align="center">
   <a href="https://chaudharyalekh.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="21" height="21" align="absmiddle" alt=""> <strong>Portfolio</strong></a> &nbsp; / &nbsp;
@@ -7,58 +8,105 @@
   <a href="https://github.com/ialekhc?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="21" height="21" align="absmiddle" alt=""> Repositories</a>
 </p>
 
-## About me
+## About Me
 
-I’m Alekh, a software engineer and UI/UX designer based in Kathmandu, Nepal. I specialise in **Flutter and native Android development** and I’m pursuing a master’s degree in Software Engineering.
+I'm Alekh Chaudhary, a **Software Engineer, UI/UX Designer and Technology Entrepreneur** based in Kathmandu, Nepal, currently pursuing a Master's degree in Software Engineering.
 
-I work on products that people use during a shift, from taking a restaurant order to checking a candidate’s travel documents. I start by mapping what each person needs to see and do. Then I prototype the screens in Figma, build reusable components and connect them to the backend.
+I build digital products at the intersection of engineering, design and business operations. My expertise spans cross-platform mobile applications, native Android development, full-stack web applications and enterprise management systems.
 
-One detail I pay close attention to is what happens between taps. If a connection drops just after someone submits an order, the interface should make it clear whether the order went through and whether it’s safe to try again.
+My approach combines thoughtful interface design, scalable software architecture and a practical understanding of real-world business challenges.
 
-## Selected projects
+I believe good software should not simply work — it should make complex processes feel effortless.
 
-<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS order preparation and service, DokoMandu pickup and delivery, and Candidate Tracker recruitment stages">
+## Selected Projects
+
+<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS and Candidate Tracker system workflows">
 
 ### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
-A drink can be ready while the kitchen is still preparing the main course. The POS tracks each item separately, so bar and kitchen staff can work through their own queues while the server manages one table order.
+A restaurant management system designed to streamline daily hospitality operations, from order management and kitchen coordination to billing and reporting.
 
-I keep the backend in a single Express application with separate modules for each business area. [Architecture tests](https://github.com/ialekhc/digit-restaurant-pos/blob/main/server/src/architecture.test.js) check that modules use each other’s public entry points and that shared code stays independent of business logic.
+- Restaurant and table management
+- Order processing and item-level tracking
+- Kitchen and bar workflow coordination
+- Modular backend architecture
+- Business reporting and operational insights
+
+The backend follows a modular Express architecture, with [architecture tests](https://github.com/ialekhc/digit-restaurant-pos/blob/main/server/src/architecture.test.js) enforcing module boundaries and separation of concerns.
 
 `React` `Node.js` `Express` `PostgreSQL`
 
-### [DokoMandu](https://www.dokomandu.com/)
-
-I’m building three Flutter apps around the same order. Customers choose a delivery time and follow progress. Merchants manage availability and preparation. Riders see where to collect the order and where to take it.
-
-A single status change means something different in each app. When a meal is ready, the kitchen has finished its work, the rider needs pickup details and the customer is still waiting for delivery. I design those screens together so the customer can distinguish “ready for pickup” from “on the way”.
-
-`Flutter` `Dart` `Riverpod` `Dio` `go_router`
-
 ### Candidate Tracker
 
-I built a recruitment dashboard that brings interview notes, documents and visa progress into one candidate record. Recruiters can see which checks are complete and what still needs attention before deployment.
+An enterprise recruitment management platform designed to simplify candidate tracking throughout the recruitment and deployment lifecycle.
 
-For example, a candidate can have a visa and a flight booked while reimbursement is still pending. The tracker treats reimbursement as a separate requirement, so the team can see what’s holding up deployment without searching through interview notes.
+- Multi-stage recruitment workflows
+- Candidate documentation management
+- Interview and screening processes
+- Visa and deployment tracking
+- Operational dashboards and reporting
+
+The platform centralises recruitment information, improves operational visibility and reduces dependency on fragmented spreadsheets.
 
 `Next.js` `TypeScript`
 
-## Engineering toolkit
+### [Digit Nepal](https://github.com/ialekhc/DigitNepal-Web)
+
+A digital technology initiative focused on delivering practical software solutions for businesses.
+
+- Custom software development
+- Mobile and web applications
+- Enterprise management systems
+- UI/UX design and digital solutions
+- Business process automation
+
+`Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
+
+## Engineering Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,figma,react,ts,nextjs,nodejs,nestjs,postgres,mongodb,redis,firebase,docker,nginx&amp;perline=8" width="440" alt="Mobile, design, web and infrastructure tools listed below">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,figma,react,ts,nextjs,nodejs,nestjs,postgres,mongodb,redis,firebase,docker,nginx&amp;perline=8" width="440" alt="Engineering toolkit">
 </p>
 
-| Area | Tools |
+| Domain | Technologies |
 |---|---|
-| Mobile | Flutter, Dart, Kotlin, Jetpack Compose |
-| Interface design | Figma, Material 3, Rive |
-| Web and APIs | TypeScript, React, Next.js, Node.js, NestJS, Express |
-| Data and deployment | PostgreSQL, MongoDB, Redis, Firebase, Docker, Nginx |
+| Mobile Engineering | Flutter, Dart, Kotlin, Jetpack Compose |
+| Frontend Engineering | React, Next.js, TypeScript, Tailwind CSS |
+| Backend Engineering | Node.js, NestJS, Express |
+| Product Design | Figma, Material 3, Design Systems, Rive |
+| Database & Caching | PostgreSQL, MongoDB, Redis, Firebase |
+| Infrastructure & Deployment | Docker, Nginx, Git, VPS |
+| Software Architecture | Modular Architecture, REST APIs, RBAC |
 
-## More to explore
+## Engineering Philosophy
 
-- [Flutter and Rive](https://github.com/ialekhc/rive-animations) — Experiments with interactive animation in Flutter.
-- [Digit Nepal](https://github.com/ialekhc/DigitNepal-Web) — A company website built with Next.js, Tailwind CSS and Framer Motion.
+- Design for people, not just requirements.
+- Build maintainable systems before chasing unnecessary complexity.
+- Prioritise security, performance and reliability.
+- Treat user experience as an engineering responsibility.
+- Solve business problems rather than simply shipping features.
 
-**Currently exploring** how to translate Figma component variants into reusable Jetpack Compose components.
+## Experiments & Exploration
+
+- [Flutter and Rive](https://github.com/ialekhc/rive-animations) — Interactive animations and mobile interface experiments.
+- Scalable SaaS architecture and multi-tenant systems.
+- Design system implementation in Jetpack Compose.
+- Business process automation and enterprise software.
+- Software security and DevOps practices.
+
+## Current Focus
+
+- Building scalable business management platforms.
+- Exploring native Android engineering with Kotlin and Jetpack Compose.
+- Developing mobile-first SaaS products for the Nepalese market.
+- Bridging the gap between product design and software architecture.
+
+---
+
+<p align="center">
+  <strong>Engineering with purpose. Designing with empathy. Building for impact.</strong>
+</p>
+
+<p align="center">
+  Kathmandu, Nepal 🇳🇵
+</p>
