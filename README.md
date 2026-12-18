@@ -20,7 +20,7 @@ I believe good software should not simply work — it should make complex proces
 
 ## Selected Projects
 
-<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS and Candidate Tracker system workflows">
+<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS: Order, Prepare, Serve. Candidate Tracker: Apply, Interview, Deploy.">
 
 ### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
