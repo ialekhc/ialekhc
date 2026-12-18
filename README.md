@@ -45,8 +45,6 @@ I approach engineering as more than writing code. The goal is to understand the 
 
 ## Selected projects
 
-<img src="./assets/project-flows.svg" width="100%" alt="Restaurant POS: Order, Prepare, Serve. Candidate Tracker: Apply, Interview, Deploy.">
-
 ### [Digit Restaurant POS](https://github.com/ialekhc/digit-restaurant-pos)
 
 A restaurant operations platform designed around the realities of a busy service environment: table management, order entry, separate preparation queues, inventory, checkout and reporting.
